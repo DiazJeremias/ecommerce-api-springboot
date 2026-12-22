@@ -1,24 +1,26 @@
 package com.jeremiasdiaz.techlab_api.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Getter
 @Setter
+@NoArgsConstructor
+@AllArgsConstructor
 @Entity
+@Table(name = "products")
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Private Long id;
+    private Long id;
 
-    Private String name;
-    Private Double price;
-    Private String image;
-    Private Long stock;
-    Private String category;
-    Private String description;
+    private String name;
+    private Double price;
+    private String image;
+    private Long stock;
+    private String category;
+    private String description;
 }
