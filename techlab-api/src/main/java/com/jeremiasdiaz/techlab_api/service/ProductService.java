@@ -3,7 +3,6 @@ package com.jeremiasdiaz.techlab_api.service;
 import com.jeremiasdiaz.techlab_api.entity.Product;
 import com.jeremiasdiaz.techlab_api.repository.ProductRepository;
 import org.springframework.stereotype.Service;
-import com.jeremiasdiaz.techlab_api.exception.ResourceNotFoundException;
 
 import java.util.List;
 
